@@ -719,6 +719,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,cn.mlhyy.top,直连',
       'DOMAIN-SUFFIX,ct.speedtest.sarl,直连',
       'DOMAIN-SUFFIX,cu.speedtest.sarl,直连',
+      'DOMAIN-SUFFIX,danmu.hinadesu.cc.cd,直连',
       'DOMAIN-SUFFIX,de.origamiart.uk,直连',
       'DOMAIN-SUFFIX,dee.origamiart.uk,直连',
       'DOMAIN-SUFFIX,dmit.origamiart.uk,直连',
