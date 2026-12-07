@@ -708,6 +708,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,2l.585820.xyz,直连',
       'DOMAIN-SUFFIX,5165163.xyz,直连',
       'DOMAIN-SUFFIX,a.huachu.xyz,直连',
+      'DOMAIN-SUFFIX,api.1e.lol,直连',
       'DOMAIN-SUFFIX,aiyun.origamiart.uk,直连',
       'DOMAIN-SUFFIX,b.huachu.xyz,直连',
       'DOMAIN-SUFFIX,c.huachu.xyz,直连',
