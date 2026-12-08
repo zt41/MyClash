@@ -752,6 +752,8 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,isif.origmiart.uk,直连',
       'DOMAIN-SUFFIX,link00.okemby.org,直连',
       'DOMAIN-SUFFIX,link01.okemby.org,直连',
+      'DOMAIN-SUFFIX,live.chapanda.sbs,直连',
+      'DOMAIN-SUFFIX,live.chapanda.site,直连',
       'DOMAIN-SUFFIX,lunarisvault.com,直连',
       'DOMAIN-SUFFIX,mygo.agagag.eu.org,直连',
       'DOMAIN-SUFFIX,mygo2.agagag.eu.org,直连',
