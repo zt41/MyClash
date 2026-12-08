@@ -748,6 +748,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,hhhk.origmiart.uk,直连',
       'DOMAIN-SUFFIX,iris.niceduck.lol,直连',
       'DOMAIN-SUFFIX,iris520.vip,直连',
+      'DOMAIN-SUFFIX,iris-ppf.irisyyds.com,直连',
       'DOMAIN-SUFFIX,irisyyds.top,直连',
       'DOMAIN-SUFFIX,isif.origmiart.uk,直连',
       'DOMAIN-SUFFIX,link00.okemby.org,直连',
