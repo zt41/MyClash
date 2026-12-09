@@ -923,6 +923,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,cf.sfcj.org,Emby',
       'DOMAIN-SUFFIX,media.emby.pro,Emby',
       'DOMAIN-SUFFIX,gcf.betop.uk,Emby',
+      'DOMAIN-SUFFIX,watch.vegatela.com,Emby',
       'DOMAIN-KEYWORD,emby,Emby',
       'PROCESS-NAME,com.mb.android,Emby',
       'PROCESS-NAME,tv.emby.embyatv,Emby',
