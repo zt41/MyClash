@@ -727,6 +727,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,dmit.origamiart.uk,直连',
       'DOMAIN-SUFFIX,dmit.origmiart.uk,直连',
       'DOMAIN-SUFFIX,dmit2.origamiart.uk,直连',
+      'DOMAIN-SUFFIX,ea139.aytplus.top,直连',
       'DOMAIN-SUFFIX,ea.eoos.top,直连',
       'DOMAIN-SUFFIX,eb.atrct.cn,直连',
       'DOMAIN-SUFFIX,em.mlhyy.top,直连',
