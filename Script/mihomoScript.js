@@ -195,6 +195,13 @@ const regionDefinitions = [
     regex: /🇹🇼|台湾|台北|高雄|(?<![A-Za-z])TWN?(?![A-Za-z])|taiwan/i,
     icon: `${iconFlagBaseUrl}China_Taiwan.svg`,
   },
+  {
+    // 自建节点：按固定命名匹配美国/香港自建的 Reality/Hy2/SS2022 节点，
+    // 节点本体来自订阅（合并订阅等），脚本里不写任何凭据；无匹配时不生成该组
+    name: '自建节点',
+    regex: /^(?:🇺🇸|🇭🇰)?\s*(?:美国|香港)-(?:Reality|Hy2|SS2022)$/,
+    icon: `${iconBaseUrl}Proxy.svg`,
+  },
 ];
 
 // 定义倍率策略组
