@@ -727,6 +727,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,cm.speedtest.sarl,直连',
       'DOMAIN-SUFFIX,cmecloud.cn,直连',
       'DOMAIN-SUFFIX,cn.mlhyy.top,直连',
+      'DOMAIN-SUFFIX,ct.origamiart.uk,直连',
       'DOMAIN-SUFFIX,ct.speedtest.sarl,直连',
       'DOMAIN-SUFFIX,cu.speedtest.sarl,直连',
       'DOMAIN-SUFFIX,danmu.hinadesu.cc.cd,直连',
