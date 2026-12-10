@@ -892,6 +892,8 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,std.cn2gias.uk,直连',
       'DOMAIN-SUFFIX,s2.array2026.cc,直连',
       'DOMAIN-SUFFIX,s3.array2026.com,直连',
+      'DOMAIN-SUFFIX,k8ai.de,直连',
+      'DOMAIN-SUFFIX,maoy.de,直连',
       'DOMAIN-SUFFIX,gd.maoy.de,直连',
       'DOMAIN-SUFFIX,yd.maoy.de,直连',
       'DOMAIN-SUFFIX,ct.k8ai.de,直连',
