@@ -167,7 +167,7 @@ const regionDefinitions = [
   {
     name: '香港',
     flag: '🇭🇰',
-    regex: /🇭🇰|香港|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong/i,
+    regex: /🇭🇰|香港|V6 HK|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong/i,
     icon: `${iconFlagBaseUrl}Hong_Kong.svg`,
   },
   {
@@ -180,7 +180,7 @@ const regionDefinitions = [
     name: '美国',
     flag: '🇺🇸',
     regex:
-      /🇺🇸|美国|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|圣地亚哥|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states/i,
+      /🇺🇸|美国|Rock US LA|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|圣地亚哥|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states/i,
     icon: `${iconFlagBaseUrl}United_States.svg`,
   },
   {
@@ -198,7 +198,7 @@ const regionDefinitions = [
   {
     name: '德国',
     flag: '🇩🇪',
-    regex: /🇩🇪|德国|法兰克福|(?<![A-Za-z])DEU?(?![A-Za-z])|germany|frankfurt/i,
+    regex: /🇩🇪|德国|Zouter De|法兰克福|(?<![A-Za-z])DEU?(?![A-Za-z])|germany|frankfurt/i,
     icon: `${iconFlagBaseUrl}Germany.svg`,
   },
   {
@@ -206,7 +206,7 @@ const regionDefinitions = [
     // 以及 Dmit Corona 节点；节点本体来自订阅（合并订阅等），
     // 脚本里不写任何凭据；无匹配时不生成该组
     name: '自建节点',
-    regex: /^(?:🇺🇸|🇭🇰|🇩🇪)?\s*(?:美国(?:v6)?|香港|德国(?:v6)?)-(?:Reality|Hy2|SS2022|Snell)$|Dmit Corona/,
+    regex: /^(?:🇺🇸|🇭🇰|🇩🇪)?\s*(?:Rock US LA(?: v6)?|V6 HK|Zouter De(?: v6)?)-(?:Reality|Hy2|SS2022|Snell)$|Dmit Corona/,
     icon: `${iconBaseUrl}Proxy.svg`,
   },
 ];
