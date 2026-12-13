@@ -196,11 +196,17 @@ const regionDefinitions = [
     icon: `${iconFlagBaseUrl}China_Taiwan.svg`,
   },
   {
-    // 自建节点：按固定命名匹配美国/香港自建的 Reality/Hy2/SS2022 节点，
+    name: '德国',
+    flag: '🇩🇪',
+    regex: /🇩🇪|德国|法兰克福|(?<![A-Za-z])DEU?(?![A-Za-z])|germany|frankfurt/i,
+    icon: `${iconFlagBaseUrl}Germany.svg`,
+  },
+  {
+    // 自建节点：按固定命名匹配美国/香港/德国自建的 Reality/Hy2/SS2022/Snell 节点，
     // 以及 Dmit Corona 节点；节点本体来自订阅（合并订阅等），
     // 脚本里不写任何凭据；无匹配时不生成该组
     name: '自建节点',
-    regex: /^(?:🇺🇸|🇭🇰)?\s*(?:美国(?:v6)?|香港)-(?:Reality|Hy2|SS2022|Snell)$|Dmit Corona/,
+    regex: /^(?:🇺🇸|🇭🇰|🇩🇪)?\s*(?:美国(?:v6)?|香港|德国(?:v6)?)-(?:Reality|Hy2|SS2022|Snell)$|Dmit Corona/,
     icon: `${iconBaseUrl}Proxy.svg`,
   },
 ];
