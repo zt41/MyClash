@@ -198,7 +198,7 @@ const regionDefinitions = [
   {
     name: '德国',
     flag: '🇩🇪',
-    regex: /🇩🇪|德国|Zouter De|云途 De|法兰克福|(?<![A-Za-z])DEU?(?![A-Za-z])|germany|frankfurt/i,
+    regex: /🇩🇪|德国|Zouter De|云途 De|铃云 De|法兰克福|(?<![A-Za-z])DEU?(?![A-Za-z])|germany|frankfurt/i,
     icon: `${iconFlagBaseUrl}Germany.svg`,
   },
   {
@@ -206,7 +206,7 @@ const regionDefinitions = [
     // 以及 Dmit Corona 节点；节点本体来自订阅（合并订阅等），
     // 脚本里不写任何凭据；无匹配时不生成该组
     name: '自建节点',
-    regex: /^(?:🇺🇸|🇭🇰|🇩🇪)?\s*(?:Rock US LA(?: v6)?|US SV CN2|V6 HK|Zouter De(?: v6)?|云途 De)-(?:Reality|Hy2|SS2022|Snell|AnyTLS)$|Dmit Corona/,
+    regex: /^(?:🇺🇸|🇭🇰|🇩🇪)?\s*(?:Rock US LA(?: v6)?|US SV CN2|V6 HK|Zouter De(?: v6)?|云途 De|铃云 De(?: v6)?)-(?:Reality|Hy2|SS2022|Snell|AnyTLS)$|Dmit Corona/,
     icon: `${iconBaseUrl}Proxy.svg`,
   },
 ];
