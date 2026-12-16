@@ -173,7 +173,7 @@ const regionDefinitions = [
   {
     name: '日本',
     flag: '🇯🇵',
-    regex: /🇯🇵|日本|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan/i,
+    regex: /🇯🇵|日本|云途 JP|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan/i,
     icon: `${iconFlagBaseUrl}Japan.svg`,
   },
   {
@@ -202,11 +202,11 @@ const regionDefinitions = [
     icon: `${iconFlagBaseUrl}Germany.svg`,
   },
   {
-    // 自建节点：按固定命名匹配美国/香港/德国自建的 Reality/Hy2/SS2022/Snell 节点，
+    // 自建节点：按固定命名匹配美国/香港/德国/日本自建的 Reality/Hy2/SS2022/Snell 节点，
     // 以及 Dmit Corona 节点；节点本体来自订阅（合并订阅等），
     // 脚本里不写任何凭据；无匹配时不生成该组
     name: '自建节点',
-    regex: /^(?:🇺🇸|🇭🇰|🇩🇪)?\s*(?:Rock US LA(?: v6)?|US SV CN2|V6 HK|Zouter De(?: v6)?|云途 De)-(?:Reality|Hy2|SS2022|Snell|AnyTLS)$|Dmit Corona/,
+    regex: /^(?:🇺🇸|🇭🇰|🇩🇪|🇯🇵)?\s*(?:Rock US LA(?: v6)?|US SV CN2|V6 HK|Zouter De(?: v6)?|云途 De|云途 JP)-(?:Reality|Hy2|SS2022|Snell|AnyTLS)$|Dmit Corona/,
     icon: `${iconBaseUrl}Proxy.svg`,
   },
 ];
