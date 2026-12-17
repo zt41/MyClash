@@ -936,6 +936,7 @@ const serviceConfigs = [
        // 自建/常用 Emby 访问地址 - 代理
       'DOMAIN-SUFFIX,mi.miraiemby.com,Emby',
       'DOMAIN-SUFFIX,iris.pvq.cc,Emby',
+      'DOMAIN-SUFFIX,iris-s02.pvq.cc,Emby',
       'DOMAIN-SUFFIX,lite.saturdayent.top,Emby',
       'DOMAIN-SUFFIX,mygo3.agagag.eu.org,Emby',
       'DOMAIN-SUFFIX,movie.kingemby.com,Emby',
