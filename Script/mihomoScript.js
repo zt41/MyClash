@@ -896,6 +896,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,emos.200038.xyz,直连',
       'DOMAIN-SUFFIX,xgayczz.xiaoheixh.de,直连',
       'DOMAIN-SUFFIX,swzhezhi.xiaoheixh.de,直连',
+      'DOMAIN-SUFFIX,sg.emby.edenflix.cc,直连',
       'DOMAIN-SUFFIX,std.cn2gias.uk,直连',
       'DOMAIN-SUFFIX,s2.array2026.cc,直连',
       'DOMAIN-SUFFIX,s3.array2026.com,直连',
