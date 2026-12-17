@@ -66,6 +66,8 @@ const ruleOptionsEnable = {
 const prefixRules = [
   // Komari 面板直连（面板流量不经节点）
   'DOMAIN,zofgk.duckdns.org,DIRECT',
+  // 弹幕 API 直连（自建服务在 Rock 机器，挂梯打不开）
+  'DOMAIN,danmu.ztljm.cc.cd,DIRECT',
   'DOMAIN,192.236.226.182.sslip.io,DIRECT',
   'IP-CIDR,192.236.226.182/32,DIRECT,no-resolve',
 
