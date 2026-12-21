@@ -902,7 +902,6 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,sg.emby.edenflix.cc,直连',
       'DOMAIN-SUFFIX,cdn.twmdzz.com,直连',
       'DOMAIN-SUFFIX,dyouno.xiaoheixh.de,直连',
-      'DOMAIN-SUFFIX,sjc.origamiart.uk,直连',
       'DOMAIN-SUFFIX,zhezhi.dynv6.net,直连',
       'DOMAIN-SUFFIX,std.cn2gias.uk,直连',
       'DOMAIN-SUFFIX,s2.array2026.cc,直连',
