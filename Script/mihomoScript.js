@@ -905,6 +905,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,zhezhi.dynv6.net,直连',
       'DOMAIN-SUFFIX,vip.fmby.taotu.ink,直连',
       'IP-CIDR,47.238.183.88/32,直连,no-resolve',
+      'DOMAIN-SUFFIX,rtemby.2332888.xyz,直连',
       'DOMAIN-SUFFIX,std.cn2gias.uk,直连',
       'DOMAIN-SUFFIX,s2.array2026.cc,直连',
       'DOMAIN-SUFFIX,s3.array2026.com,直连',
