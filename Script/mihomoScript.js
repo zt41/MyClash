@@ -909,6 +909,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,caedeg.chapanda.site,直连',
       'DOMAIN-SUFFIX,usedeg.chapanda.site,直连',
       'DOMAIN-SUFFIX,deedeg.chapanda.site,直连',
+      'DOMAIN-SUFFIX,fe.taotu.ink,直连',
       'DOMAIN-SUFFIX,std.cn2gias.uk,直连',
       'DOMAIN-SUFFIX,s2.array2026.cc,直连',
       'DOMAIN-SUFFIX,s3.array2026.com,直连',
