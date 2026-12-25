@@ -74,9 +74,6 @@ const prefixRules = [
   // 规则集下载域名，避免出现鸡蛋问题（规则集本身走 jsdmirror CDN，若被代理到国外节点可能拉取失败）
   'DOMAIN,cdn.jsdmirror.com,直连',
 
-  // PCDN拦截（名单源自 DuoJLa/PCDN-Block，清洗版托管于 zt41/surge.config 每日同步，远程更新）
-  'RULE-SET,pcdn_block,REJECT',
-
   // Muse 分流（走 AI 策略组）
   'DOMAIN-SUFFIX,muse.ai,AI',
 
@@ -258,14 +255,6 @@ const baseRuleProviders = {
     url: `${ruleSetBaseUrl}geosite/private.mrs`,
     path: './ruleset/private.mrs',
     'path-in-bundle': 'geo/geosite/private.mrs',
-  },
-  pcdn_block: {
-    type: 'http',
-    format: 'text',
-    behavior: 'classical',
-    interval: 86400,
-    url: 'https://raw.githubusercontent.com/zt41/surge.config/main/PCDN-Block.list',
-    path: './ruleset/pcdn-block.list',
   },
   private_ip: {
     ...ruleProviderCommonIpcidr,
@@ -1902,11 +1891,6 @@ function buildDnsAndHostsConfig(config, filteredProxies) {
     // 解决谷歌商店无法下载的问题
     'services.googleapis.cn': 'services.googleapis.com',
 
-    // 屏蔽哔哩哔哩PCDN，解决访问视频/直播卡顿问题
-    '+.mcdn.bilivideo.com': ['0.0.0.0'],
-    '+.mcdn.bilivideo.cn': ['0.0.0.0'],
-    '+.edge.mountaintoys.cn': ['0.0.0.0'],
-    '+.h2.smtcdns.net': ['0.0.0.0'],
   };
 
   return { dns, hosts, proxies: mappedProxies };
