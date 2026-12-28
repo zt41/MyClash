@@ -70,6 +70,9 @@ const prefixRules = [
   'DOMAIN,danmu.ztljm.cc.cd,DIRECT',
   'DOMAIN,192.236.226.182.sslip.io,DIRECT',
   'IP-CIDR,192.236.226.182/32,DIRECT,no-resolve',
+  // 寻星直连（走代理出口 IP 变化会踢登录，抢号期间必须直连）
+  'DOMAIN-SUFFIX,findstars.cn,DIRECT',
+  'DOMAIN-SUFFIX,ihezu.com,DIRECT',
 
   // 规则集下载域名，避免出现鸡蛋问题（规则集本身走 jsdmirror CDN，若被代理到国外节点可能拉取失败）
   'DOMAIN,cdn.jsdmirror.com,直连',
