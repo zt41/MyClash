@@ -208,7 +208,7 @@ const regionDefinitions = [
     // 以及 Dmit Corona 节点；节点本体来自订阅（合并订阅等），
     // 脚本里不写任何凭据；无匹配时不生成该组
     name: '自建节点',
-    regex: /^(?:🇺🇸|🇭🇰|🇩🇪|🇯🇵)?\s*(?:Rock US LA(?: v6)?|V6 HK|HK CDT|Zouter De(?: v6)?|云途 De)-(?:Reality|Hy2|AnyTLS)$|Dmit Corona|GatewaySentry/,
+    regex: /^(?:🇺🇸|🇭🇰|🇩🇪|🇯🇵)?\s*(?:Rock US LA(?: v6)?|V6 HK|HK CDT|Zouter De(?: v6)?|云途 De)-(?:Reality|Hy2|AnyTLS)$|Dmit Corona/,
     icon: `${iconBaseUrl}Proxy.svg`,
   },
 ];
