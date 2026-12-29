@@ -204,11 +204,11 @@ const regionDefinitions = [
     icon: `${iconFlagBaseUrl}Germany.svg`,
   },
   {
-    // 自建节点：按固定命名匹配美国/香港/德国/日本自建的 Reality/Hy2/SS2022/Snell 节点，
+    // 自建节点：按固定命名匹配美国/香港/德国/日本自建的 Reality/Hy2/AnyTLS 节点，
     // 以及 Dmit Corona 节点；节点本体来自订阅（合并订阅等），
     // 脚本里不写任何凭据；无匹配时不生成该组
     name: '自建节点',
-    regex: /^(?:🇺🇸|🇭🇰|🇩🇪|🇯🇵)?\s*(?:Rock US LA(?: v6)?|US SV CN2|V6 HK|HK CDT|Zouter De(?: v6)?|云途 De)-(?:Reality|Hy2|SS2022|Snell|AnyTLS|TUIC)$|Dmit Corona/,
+    regex: /^(?:🇺🇸|🇭🇰|🇩🇪|🇯🇵)?\s*(?:Rock US LA(?: v6)?|V6 HK|HK CDT|Zouter De(?: v6)?|云途 De)-(?:Reality|Hy2|AnyTLS)$|Dmit Corona|GatewaySentry/,
     icon: `${iconBaseUrl}Proxy.svg`,
   },
 ];
