@@ -1900,6 +1900,14 @@ function buildDnsAndHostsConfig(config, filteredProxies) {
     // 解决谷歌商店无法下载的问题
     'services.googleapis.cn': 'services.googleapis.com',
 
+    // 2026-12-30 joey 电脑 hosts 把这几个域名解析到 127.0.0.1，强制 CNAME 绕过
+    'music.163.com': 'music.163.com.163jiasu.com',
+    'interfacepc.music.163.com': 'music.163.com.163jiasu.com',
+    'qqmusic.qq.com': 'common.y.qq.com',
+    'aqqmusic.tc.qq.com': 'ovslmt.mid.apdcdn.com',
+    'api.bilibili.com': 'a.w.bilicdn1.com',
+    'ptlogin2.qq.com': 'ins-hegn31l3.ias.tencent-cloud.net',
+
   };
 
   return { dns, hosts, proxies: mappedProxies };
