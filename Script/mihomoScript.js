@@ -79,10 +79,10 @@ const prefixRules = [
   'DOMAIN-SUFFIX,geekertao.com,直连',
   'DOMAIN-SUFFIX,ctcehs.com,直连',
   // Komari 面板直连（面板流量不经节点）
-  'DOMAIN,zofgk.duckdns.org,DIRECT',
+  'DOMAIN,zofgk.duckdns.org,默认代理',
   // 弹幕 API 直连（自建服务在 Rock 机器，挂梯打不开）
   'DOMAIN,danmu.ztljm.cc.cd,DIRECT',
-  'DOMAIN,192.236.226.182.sslip.io,DIRECT',
+  'DOMAIN,192.236.226.182.sslip.io,默认代理',
   'IP-CIDR,192.236.226.182/32,DIRECT,no-resolve',
   // 寻星直连（走代理出口 IP 变化会踢登录，抢号期间必须直连）
   'DOMAIN-SUFFIX,findstars.cn,DIRECT',
