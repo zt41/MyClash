@@ -65,15 +65,15 @@ const ruleOptionsEnable = {
 // 定义前置规则
 const prefixRules = [
   // 音乐/B站/QQ登录白名单直连（2026-12-30 joey 电脑 FlClash 这几个域名连接被拒绝，加白名单置顶）
-  'DOMAIN-SUFFIX,qqmusic.qq.com,香港',
-  'DOMAIN-SUFFIX,tc.qq.com,香港',
-  'DOMAIN-SUFFIX,ptlogin2.qq.com,香港',
-  'DOMAIN-SUFFIX,music.163.com,香港',
-  'DOMAIN-SUFFIX,bilibili.com,香港',
-  'DOMAIN-SUFFIX,music.126.net,香港',
-  'DOMAIN-SUFFIX,apdcdn.com,香港',
-  'DOMAIN-SUFFIX,y.qq.com,香港',
-  'DOMAIN-SUFFIX,163jiasu.com,香港',
+  'DOMAIN-SUFFIX,qqmusic.qq.com,直连',
+  'DOMAIN-SUFFIX,tc.qq.com,直连',
+  'DOMAIN-SUFFIX,ptlogin2.qq.com,直连',
+  'DOMAIN-SUFFIX,music.163.com,直连',
+  'DOMAIN-SUFFIX,bilibili.com,直连',
+  'DOMAIN-SUFFIX,music.126.net,直连',
+  'DOMAIN-SUFFIX,apdcdn.com,直连',
+  'DOMAIN-SUFFIX,y.qq.com,直连',
+  'DOMAIN-SUFFIX,163jiasu.com,直连',
   // Komari 面板直连（面板流量不经节点）
   'DOMAIN,zofgk.duckdns.org,DIRECT',
   // 弹幕 API 直连（自建服务在 Rock 机器，挂梯打不开）
