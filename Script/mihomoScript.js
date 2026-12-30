@@ -73,6 +73,7 @@ const prefixRules = [
   'DOMAIN-SUFFIX,music.126.net,香港',
   'DOMAIN-SUFFIX,apdcdn.com,香港',
   'DOMAIN-SUFFIX,y.qq.com,香港',
+  'DOMAIN-SUFFIX,163jiasu.com,香港',
   // Komari 面板直连（面板流量不经节点）
   'DOMAIN,zofgk.duckdns.org,DIRECT',
   // 弹幕 API 直连（自建服务在 Rock 机器，挂梯打不开）
