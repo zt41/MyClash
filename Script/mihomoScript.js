@@ -1973,7 +1973,7 @@ function main(config) {
     enable: true,
     stack: 'mixed',
     'auto-route': true,
-    'strict-route': true,
+    'strict-route': false, // 2026-12-30 joey Windows FlClash 直连回环 reject loopback，关严格路由
     'auto-redirect': true,
     'auto-detect-interface': true,
     'dns-hijack': ['any:53', 'tcp://any:53'],
