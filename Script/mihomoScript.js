@@ -1866,7 +1866,7 @@ function buildDnsAndHostsConfig(config, filteredProxies) {
     ipv6: true,
     'use-hosts': true,
     'cache-algorithm': 'arc',
-    'use-system-hosts': true,
+    'use-system-hosts': false, // 2026-12-30 joey 电脑 hosts 把 music.163/qqmusic 等解析到 127.0.0.1 导致直连被拒绝，关掉系统 hosts
     'enhanced-mode': 'fake-ip',
     'fake-ip-range': '198.18.0.1/15',
     'fake-ip-range6': '2001:2::1/48',
