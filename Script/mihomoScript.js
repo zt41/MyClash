@@ -958,6 +958,8 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,iris.pvq.cc,Emby',
       'DOMAIN-SUFFIX,iris-s02.pvq.cc,Emby',
       'DOMAIN-SUFFIX,yuchu.tv,Emby',
+      'DOMAIN-SUFFIX,ciallo.party,Emby',
+      'DOMAIN-SUFFIX,embyplayer.top,Emby',
       'DOMAIN-SUFFIX,lite.saturdayent.top,Emby',
       'DOMAIN-SUFFIX,mygo3.agagag.eu.org,Emby',
       'DOMAIN-SUFFIX,movie.kingemby.com,Emby',
