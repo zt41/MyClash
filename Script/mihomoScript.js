@@ -757,6 +757,7 @@ const serviceConfigs = [
       'DOMAIN-SUFFIX,ea.eoos.top,直连',
       'DOMAIN-SUFFIX,eb.atrct.cn,直连',
       'DOMAIN-SUFFIX,em.mlhyy.top,直连',
+      'DOMAIN-SUFFIX,w.mlhyy.top,直连',
       'DOMAIN-SUFFIX,emby.bbqwq.com,直连',
       'DOMAIN-SUFFIX,emby.di0.uk,直连',
       'DOMAIN-SUFFIX,emby.huangmin.cc.cd,直连',
